@@ -130,7 +130,7 @@ except Exception as e:
     st.stop()
 
 # SHAP background: use a small sample for speed
-background_size = min(50, len(X_test_processed))
+background_size = min(100, len(X_test_processed))
 background = shap.sample(X_test_processed, background_size, random_state=42)
 
 # =========================================================
