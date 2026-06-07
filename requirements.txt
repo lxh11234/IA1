@@ -1,0 +1,10 @@
+streamlit==1.30.0
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+shap==0.45.1
+xgboost==2.0.3
+catboost==1.2.5
+matplotlib==3.9.2
+pywaffle==1.1.1
